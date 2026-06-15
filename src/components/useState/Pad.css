@@ -1,0 +1,12 @@
+.pad-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 400px;
+}
+
+.pad {
+  height: 80px;
+  border: 1px solid black;
+  cursor: pointer;
+}
