@@ -1,4 +1,8 @@
-body{
+@import "tailwindcss";
+#right::-webkit-scrollbar{
+  display: none;
+}
+/*body{
   font-family: Arial, Helvetica, sans-serif;
   background: #27292c;
   color: white;
@@ -32,3 +36,4 @@ h1{
   margin-top: 20%;
   height: 30px;
 }
+*/

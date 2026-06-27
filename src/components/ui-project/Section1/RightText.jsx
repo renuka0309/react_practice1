@@ -1,0 +1,14 @@
+
+import RightCard from './RightCard'
+
+const RightText=(props)=>{
+  return (
+      <div className='h-full flex overflow-x-auto flex-nowrap gap-10 p-5 w-3/4'>
+       {props.users.map(function(elem,idx){
+         return <RightCard key={idx} id={idx} img={elem.img} tag={elem.tag}/>
+       })}
+      </div>
+    )
+}
+
+export default RightText 

@@ -8,5 +8,5 @@ export default function Component(props){
 }
 Component.propTypes={
     name: PropTypes.string.isRequired,
-    age: PropTypes.number,
+    age: PropTypes.number.isRequired,
 };

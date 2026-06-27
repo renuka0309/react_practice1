@@ -1,12 +1,14 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import './index.css'
 //import './components/chefClaude/index.css'
 //import App from './components/chefClaude/App'
-import ComponentApp from '../React_topics/ComponentApp'
+import App from './components/ui-project/App'
+//import LifeCycleMethods from '../React_topics/LifeCycleMethods'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-   <ComponentApp />
+   <App />
   </StrictMode>
   
 )
